@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idscalib-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of IDS threshold self-calibration on non-alerts"
+requires-python = ">=3.10"
